@@ -1,0 +1,82 @@
+/* Write your CSS here */
+.bg-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 15px;
+  padding-top: 25px;
+}
+.main-heading {
+  color: #0f172a;
+  font-size: 28px;
+  text-align: center;
+  font-family: 'Lobster';
+}
+.language-filter-container {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding-left: 0;
+}
+.repos-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding-left: 0;
+}
+.fail-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+.failure-image {
+  height: 150px;
+  width: 250px;
+}
+.failure {
+  color: #0f172a;
+  font-size: 29px;
+  text-align: center;
+  font-family: 'Bree Serif';
+}
+@media (min-width: 576px) {
+  .language-filter-container {
+    justify-content: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .repos-container {
+    justify-content: flex-start;
+    width: 90%;
+    /* border: 2px solid gold; */
+  }
+  .main-heading {
+    font-size: 38px;
+  }
+  .button {
+    font-size: 20px;
+  }
+  .failure-image {
+    height: 230px;
+    width: 380px;
+  }
+  .failure {
+    font-size: 38px;
+  }
+}
+@media (min-width: 1200px) {
+  .repos-container {
+    width: 80%;
+  }
+}
